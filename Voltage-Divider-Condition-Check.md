@@ -19,3 +19,15 @@ Set V<sub>GEM</sub> such that the Imon value is 50 µA. The typical voltage valu
 
 ⚠️ **Caution**  
 When measuring the voltage, only turn on the target segment and keep all other segments turned off.
+
+### 3. V–I Relation Measurement
+Next, turn on the divider channels and measure the voltage–current (V–I) relation.
+This step is necessary to determine which VGEM value should be applied in order to achieve the desired current through the GEM.
+
+When the divider is connected to the TPC, the system behaves as a parallel circuit. Therefore, the current measured at the divider is not identical to the actual current flowing through the GEM.
+
+In typical TPC operation, we supply about 300 µA to the GEM.
+However, applying 300 µA all at once is risky, so the current should be increased gradually from lower values.
+The purpose of this measurement is to establish a reference curve.
+
+The typical values are shown below (note: small differences of a few volts may occur).
