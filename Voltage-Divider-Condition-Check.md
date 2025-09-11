@@ -30,7 +30,9 @@ In typical TPC operation, we supply about 300 µA to the GEM.
 However, applying 300 µA all at once is risky, so the current should be increased gradually from lower values.
 The purpose of this measurement is to establish a reference curve.
 
-The typical values are shown below (note: small differences of a few volts may occur).
+The typical values are shown below. (K1.8BR Log Book #4 p114 - p115)
+Note: small differences of a few volts may occur.
+
 | V<sub>GEM</sub> (V)| I<sub>GEM</sub> (µA) |
 |:----------------------:|:--------------:|
 | 405  | 50  |
