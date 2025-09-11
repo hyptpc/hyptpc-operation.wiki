@@ -1,6 +1,6 @@
 ## Setup
 <div align="center">
-     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/divider_check_setup1.jpeg" width="50%"/>
+     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/divider_check_setup1.jpeg" width="70%"/>
 </div>
 
 ## Voltage Divider Schematic
