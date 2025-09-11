@@ -23,7 +23,7 @@ During this step, the spark monitor must be enabled.
 
 ⚠️ **Caution**
 * Before applying HV, always check that:
-  * VGate+ and VGate– = 0
+  * V<sub>Gate+</sub>, V<sub>Gate–</sub>, V<sub>Gate0</sub> and V<sub>FB</sub> are properly connected
   * All connectors (except the cathode) are properly connected
   * GEM connectors are firmly seated
   * Double check all connections together with a colleague.
