@@ -23,9 +23,10 @@ The HypTPC consists of a triple-GEM system, where the applied voltage to each st
 </div>
 Before the voltages are applied to each GEM segment, all channels of the voltage divider must be checked to ensure they are working properly.
 Set V<sub>GEM</sub> such that the Imon value is 50 µA. The typical voltage values for each section are as follows:
-* GEM1 : 3.6 – 3.7 V
-* GEM2 : 2.4 – 2.5 V
-* GEM3 : 2.4 – 2.5 V
+
+* Top GEM : 3.6 – 3.7 V
+* Middle GEM : 2.4 – 2.5 V
+* Bottom GEM : 2.4 – 2.5 V
 
 ⚠️ **Caution**  
 * When measuring the voltage, only turn on the target segment and keep all other segments turned off.
