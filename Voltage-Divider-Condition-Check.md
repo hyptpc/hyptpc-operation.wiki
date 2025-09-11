@@ -31,3 +31,31 @@ However, applying 300 µA all at once is risky, so the current should be increas
 The purpose of this measurement is to establish a reference curve.
 
 The typical values are shown below (note: small differences of a few volts may occur).
+| V<sub>GEM</sub> (V)| | I<sub>GEM</sub> (µA) |
+|----------------------|--------------|
+| 405  | 50  |
+| 805  | 100 |
+| 1204 | 150 |
+| 1600 | 200 |
+| 1994 | 250 |
+| 2073 | 260 |
+| 2151 | 270 |
+| 2229 | 280 |
+| 2308 | 290 |
+| 2386 | 300 |
+| 2401 | 302 |
+| 2425 | 305 |
+| 2440 | 307 | 
+| 2448 | 308 |
+| 2456 | 309 |
+| 2463 | 310 |
+| 2471 | 311 |
+| 2479 | 312 |
+| 2487 | 313 |
+| 2495 | 314 |
+| 2502 | 315 |
+| 2510 | 316 |
+| 2518 | 317 |
+| 2526 | 318 |
+| 2534 | 319 |
+| 2541 | 320 |
