@@ -7,7 +7,7 @@
 ### 1. Resistor Chain
 The HypTPC consists of a triple-GEM system, where the applied voltage to each stage is controlled by a resistor chain. Before applying high voltage directly to the HypTPC, the resistance values are measured. The typical values are shown below (K1.8BR Log Book #3, p.162).
 <div align="center">
-     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/divider_resistance.png" width="15%"/>
+     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/divider_resistance.png" width="30%"/>
 </div>
 
 ### 2. Check All Voltage Divider Channels Prior to GEM Operation
@@ -32,7 +32,11 @@ The purpose of this measurement is to establish a reference curve.
 
 The typical values are shown below. (K1.8BR Log Book #4 p114 - p115)
 
-Note: small differences of a few volts may occur.
+⚠️ **Note**
+* Small variations of a few volts may occur.
+* When checking with a multimeter at the test pin, make sure to press the probe firmly.
+If the contact is too weak, the voltage reading may not be reliable.
+
 
 | V<sub>GEM</sub> (V)| I<sub>GEM</sub> (µA) |
 |:----------------------:|:--------------:|
