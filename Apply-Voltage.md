@@ -9,6 +9,8 @@ After applying HV to the GEM, the next step is to apply high voltage to the cath
 ### 1. NARVAL DAQ Initialization
 Before operation, perform the HypTPC DAQ initialization to confirm that the system status is stable.
 
+[HypTPC DAQ Manual (PDF)](https://github.com/hyptpc/hyptpc-operation/blob/main/fig/HypTPC_DAQ_Manual_v20240116.pdf)
+
 **DAQ Initialization Parameters**
 * Gate width: 13.6 µs
 * Time bucket: 170
