@@ -34,3 +34,8 @@ After initialization, verify that all pads show normal pulse shapes.
      <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/initial_succeed.png" width="70%"/>
 </div>
 
+## 2. Stepwise HV Application
+Use the table below as a reference for the typical stepwise application:
+|V<sub>cathode</sub>| V<sub>GEM</sub>|
+| | |
+
