@@ -1,0 +1,34 @@
+## Setup (w/o Gate Pulser)
+<div align="center">
+     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/wo_pulser.jpeg" width="50%"/>
+</div>
+
+## Process
+After applying HV to the GEM, the next step is to apply high voltage to the cathode, enabling full HypTPC operation.
+
+### 1. NARVAL DAQ Initialization
+Before operation, perform the HypTPC DAQ initialization to confirm that the system status is stable.
+
+**DAQ Initialization Parameters**
+* Gate width: 13.6 µs
+* Time bucket: 170
+
+Set the parameters as above and complete the initialization.
+
+**Pulse Check**
+
+After initialization, verify that all pads show normal pulse shapes.
+* A proper initialization will result in pedestal values close to 500.
+* If some pads show abnormal pulse values (as in the figure below), the initialization has not been successful.
+* In such a case, repeat the initialization until all pedestal values are around 500 and the pulse shapes are stable.
+
+**Initialiation failed**
+<div align="center">
+     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/initial_fail.png" width="70%"/>
+</div>
+
+**Initialization succeeded**
+<div align="center">
+     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/initial_succeed.png" width="70%"/>
+</div>
+
