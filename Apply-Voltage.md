@@ -34,7 +34,7 @@ After initialization, verify that all pads show normal pulse shapes.
      <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/initial_succeed.png" width="70%"/>
 </div>
 
-## 2. Stepwise HV Application
+### 2. Stepwise HV Application
 Use the table below as a reference for the typical stepwise application (K1.8BR Log Book #4 p119):
 |V<sub>Cathode</sub> (V)| V<sub>GEM</sub> (V)|
 |:----------------------:|:--------------:|
@@ -55,5 +55,25 @@ Use the table below as a reference for the typical stepwise application (K1.8BR 
 |10836|2386|
 
 For full HypTPC operation, the voltage difference between V<sub>GEM</sub> and V<sub>Cathode</sub> should be set to **8450 V**, which corresponds to an electric field of **130 V/cm** in the drift volume.
+
+**Cathode Voltage Control Procedure**
+
+When ramping up the GEM voltage step by step, the V<sub>Cathode</sub> should initially be fixed at 3000 V.
+* In the TPC HV control, set Cathode Lock = ON.
+* Then set V<sub>Cathode</sub> = 3000 V.
+<div align="center">
+     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/vcat_3000.png" width="70%"/>
+</div>
+
+After the V<sub>GEM</sub> have been set, switch to the final operating condition that matches the required E-field.
+* Turn Cathode Lock = OFF.
+* In this mode, the V<sub>Cathode</sub> is automatically calculated based on the applied VGEM,
+so that the correct voltage difference is maintained.
+<div align="center">
+     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/vcat_130.png" width="70%"/>
+</div>
+
+
+
 
 
