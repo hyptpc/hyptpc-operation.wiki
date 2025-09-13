@@ -35,7 +35,25 @@ After initialization, verify that all pads show normal pulse shapes.
 </div>
 
 ## 2. Stepwise HV Application
-Use the table below as a reference for the typical stepwise application:
-|V<sub>cathode</sub>| V<sub>GEM</sub>|
-| | |
+Use the table below as a reference for the typical stepwise application (K1.8BR Log Book #4 p119):
+|V<sub>Cathode</sub> (V)| V<sub>GEM</sub> (V)|
+|:----------------------:|:--------------:|
+| 3000| 0|
+|3000| 405|
+|3000| 805|
+|3000|1204|
+|3000|1600|
+|3000|1994|
+|3000|2073|
+|3000|2151|
+|3000|2229|
+|3000|2268|
+|3000|2308|
+|3000|2347|
+|3000|2386|
+|5000|2386|
+|10836|2386|
+
+For full HypTPC operation, the voltage difference between V<sub>GEM</sub> and V<sub>Cathode</sub> should be set to **8450 V**, which corresponds to an electric field of **130 V/cm** in the drift volume.
+
 
