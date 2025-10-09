@@ -1,6 +1,6 @@
 ## Setup
 <div align="center">
-     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/spark_monitor_setup1.png" width="70%"/>
+     <img src="https://github.com/hyptpc/hyptpc-operation/blob/main/fig/spark_monitor_251009.png" width="70%"/>
 </div>
 
 ⚠️ **Note**
