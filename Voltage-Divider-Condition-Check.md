@@ -43,7 +43,7 @@ In typical TPC operation, we supply about 300 µA to the GEM.
 However, applying 300 µA all at once is risky, so the current should be increased gradually from lower values.
 The purpose of this measurement is to establish a reference curve.
 
-The typical values are shown below. (K1.8BR Log Book #4 p114 - p115)
+The typical values are shown below. (K1.8BR Log Book #5 p44 - p45)
 
 ⚠️ **Note**
 * Small variations of a few volts may occur.
@@ -54,14 +54,20 @@ The typical values are shown below. (K1.8BR Log Book #4 p114 - p115)
 | 405  | 50  |
 | 805  | 100 |
 | 1204 | 150 |
-| 1600 | 200 |
-| 1994 | 250 |
-| 2073 | 260 |
-| 2151 | 270 |
-| 2229 | 280 |
-| 2308 | 290 |
-| 2386 | 300 |
-| 2401 | 302 |
+| 1601 | 200 |
+| 1995 | 250 |
+| 2034 | 255 |
+| 2074 | 260 |
+| 2113 | 265 |
+| 2152 | 270 |
+| 2191 | 275 |
+| 2230 | 280 |
+| 2270 | 285 |
+| 2309 | 290 |
+| 2348 | 295 |
+| 2387 | 300 |
+| 2395 | 301 |
+| 2403 | 302 |
 | 2425 | 305 |
 | 2440 | 307 | 
 | 2448 | 308 |
