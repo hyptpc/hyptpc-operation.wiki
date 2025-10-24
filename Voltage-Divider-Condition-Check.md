@@ -44,7 +44,9 @@ However, applying 300 µA all at once is risky, so the current should be increas
 The purpose of this measurement is to establish a reference curve.
 
 The typical values are shown below. (K1.8BR Log Book #5 p44 - p45)
+
 Please use this check sheet for the measurement.
+
 https://docs.google.com/spreadsheets/d/1_EG1UY0F2GKJWkX14xqDX60sAJFRmErtk1Y3eYzTHrg/edit?gid=0#gid=0
 
 ⚠️ **Note**
