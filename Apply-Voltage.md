@@ -7,6 +7,7 @@
 After applying HV to the GEM, the next step is to apply high voltage to the cathode, enabling full HypTPC operation.
 
 Please use the below sheet when you apply HV.
+
 https://docs.google.com/spreadsheets/d/1c3vMUGY0VyrpRtGrgLXDDClO7CKA6mexh8HbEEwpnjI/edit?gid=0#gid=0
 
 ### 1. NARVAL DAQ Initialization
