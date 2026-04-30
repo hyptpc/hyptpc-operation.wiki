@@ -8,3 +8,4 @@ Welcome to the hyptpc operation wiki!
   * [[Voltage Divider Condition Check]]
   * [[GEM Condition Check]]
   * [[Apply Voltage]]
+  * [[Gate Operation]]
